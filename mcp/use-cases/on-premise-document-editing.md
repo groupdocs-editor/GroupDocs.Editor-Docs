@@ -40,7 +40,7 @@ The commands and config snippets on this page are for the **.NET** build of the 
 
 * **Transport:** the AI client *starts the server as a child process* (`dnx` or `docker run -i`) and communicates over standard input/output. The server never listens on a network socket.
 * **Data path:** agent → local server → local filesystem. Documents are read from, and edited copies written to, the storage and output folders you configure; nothing is overwritten. In Docker, the mounted folders are all the server can see.
-* **Network use:** the server makes no outbound calls of its own, except metered licensing and the *remote resources* below. The launcher does: `dnx GroupDocs.Editor.Mcp --yes` without a version asks nuget.org for the latest one at each start, so pin it (`GroupDocs.Editor.Mcp@26.10.0`) and keep the package cached to start offline. Docker pulls from ghcr.io / docker.io only while the image is missing.
+* **Network use:** the server makes no outbound calls of its own, except metered licensing and the *remote resources* below. The launcher does: `dnx GroupDocs.Editor.Mcp --yes` without a version asks nuget.org for the latest one at each start, so pin it (`GroupDocs.Editor.Mcp@26.12.1`) and keep the package cached to start offline. Docker pulls from ghcr.io / docker.io only while the image is missing.
 * **Telemetry:** none. The engine edits documents in-process.
 
 ## Docker deployment inside the perimeter
@@ -51,10 +51,10 @@ docker run --rm -i --user "$(id -u):$(id -g)" \
   -v /srv/licenses:/license:ro \
   -e GROUPDOCS_MCP_STORAGE_PATH=/data \
   -e GROUPDOCS_LICENSE_PATH=/license/GroupDocs.Editor.lic \
-  ghcr.io/groupdocs-editor/editor-net-mcp:26.10.0
+  ghcr.io/groupdocs-editor/editor-net-mcp:26.12.1
 ```
 
-* Pin the tag (`:26.10.0`, not `:latest`).
+* Pin the tag (`:26.12.1`, not `:latest`).
 * Mount only the folders the agent should reach; the licence read-only. Set `GROUPDOCS_MCP_OUTPUT_PATH` to keep edited copies apart from the originals.
 * `--user "$(id -u):$(id -g)"` (Linux) lets the container, which runs as a non-root user, write into a folder you own. A JSON client config runs no shell to expand it — write the numbers: `"--user", "1000:1000"`.
 * Multi-arch images (linux/amd64 + linux/arm64) with the fonts PDF output needs.

@@ -149,6 +149,7 @@ The server uses MCP's **local stdio transport**: your AI client starts the serve
 * [Quick start]({{< ref "editor/mcp/getting-started/_index.md" >}}) · [Use cases]({{< ref "editor/mcp/use-cases/_index.md" >}}) · [Supported formats]({{< ref "editor/mcp/supported-formats.md" >}}) · [Troubleshooting & FAQ]({{< ref "editor/mcp/troubleshooting-faq.md" >}})
 * GitHub: [server source](https://github.com/groupdocs-editor/GroupDocs.Editor.Mcp) · [installer](https://github.com/groupdocs/GroupDocs.Mcp.Installer) · [integration tests](https://github.com/groupdocs-editor/GroupDocs.Editor.Mcp.Tests)
 * [NuGet package](https://www.nuget.org/packages/GroupDocs.Editor.Mcp) · [Docker image](https://github.com/groupdocs-editor/GroupDocs.Editor.Mcp/pkgs/container/editor-net-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-editor/groupdocs-editor-mcp)
+* [Other GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/) — every server with its version, install command and links
 * The library behind it: [GroupDocs.Editor for .NET]({{< ref "editor/net/_index.md" >}})
 * [GroupDocs.Editor MCP product page](https://products.groupdocs.com/editor/mcp/) — one-click install for VS Code and Cursor, configs for every other client
 * Questions: [Editor forum](https://forum.groupdocs.com/c/editor/20)

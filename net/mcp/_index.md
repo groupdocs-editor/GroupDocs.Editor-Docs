@@ -15,7 +15,7 @@ Everything needed to **install and run** the GroupDocs.Editor MCP server on the 
 
 | The .NET build at a glance | |
 |---|---|
-| Package | [`GroupDocs.Editor.Mcp`](https://www.nuget.org/packages/GroupDocs.Editor.Mcp) (current **26.10.0**) |
+| Package | [`GroupDocs.Editor.Mcp`](https://www.nuget.org/packages/GroupDocs.Editor.Mcp) (current **26.12.1**) |
 | One-command run | `dnx GroupDocs.Editor.Mcp --yes` |
 | Container images | `ghcr.io/groupdocs-editor/editor-net-mcp` · `groupdocs/editor-net-mcp` |
 | Prerequisites | [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) for the NuGet channel, or Docker |

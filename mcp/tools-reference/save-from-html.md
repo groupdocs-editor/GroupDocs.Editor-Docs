@@ -7,7 +7,7 @@ description: "The save_from_html MCP tool saves edited HTML back as DOCX, XLSX, 
 keywords: save_from_html MCP tool, HTML to docx, splice worksheet back into workbook, replace one slide AI agent, save edited HTML as PDF
 productName: GroupDocs.Editor MCP Server
 generated: true
-serverVersion: 26.10.0
+serverVersion: 26.12.1
 toc: True
 ---
 

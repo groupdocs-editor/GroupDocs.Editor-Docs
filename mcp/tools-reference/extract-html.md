@@ -7,7 +7,7 @@ description: "The extract_html MCP tool turns a document — or one worksheet, o
 keywords: extract_html MCP tool, convert docx to editable HTML, edit one worksheet AI, edit one slide AI agent, PDF to HTML for editing
 productName: GroupDocs.Editor MCP Server
 generated: true
-serverVersion: 26.10.0
+serverVersion: 26.12.1
 toc: True
 ---
 

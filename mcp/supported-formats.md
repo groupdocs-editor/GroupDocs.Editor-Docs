@@ -9,7 +9,7 @@ productName: GroupDocs.Editor MCP Server
 toc: True
 ---
 
-The server opens these formats for editing and saves them to the formats on the right — the list [`get_supported_formats`]({{< ref "editor/mcp/tools-reference/get-supported-formats.md" >}}) returns on server 26.10.0. The library's canonical matrix: [supported document formats]({{< ref "editor/net/getting-started/supported-document-formats.md" >}}).
+The server opens these formats for editing and saves them to the formats on the right — the list [`get_supported_formats`]({{< ref "editor/mcp/tools-reference/get-supported-formats.md" >}}) returns on server 26.12.1. The library's canonical matrix: [supported document formats]({{< ref "editor/net/getting-started/supported-document-formats.md" >}}).
 
 | Family | Opens | Saves to | Parts |
 |---|---|---|---|

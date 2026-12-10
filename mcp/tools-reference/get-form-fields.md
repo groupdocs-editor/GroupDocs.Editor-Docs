@@ -7,7 +7,7 @@ description: "The get_form_fields MCP tool lists the fillable fields of a Word f
 keywords: get_form_fields MCP tool, list Word form fields AI, docx form field names, read form values agent
 productName: GroupDocs.Editor MCP Server
 generated: true
-serverVersion: 26.10.0
+serverVersion: 26.12.1
 toc: True
 ---
 

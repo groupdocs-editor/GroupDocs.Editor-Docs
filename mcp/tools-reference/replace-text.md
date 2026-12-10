@@ -7,7 +7,7 @@ description: "The replace_text MCP tool finds and replaces text in Word, Excel, 
 keywords: replace_text MCP tool, find and replace docx keep formatting, AI agent change text in document, regex replace Word Excel PowerPoint
 productName: GroupDocs.Editor MCP Server
 generated: true
-serverVersion: 26.10.0
+serverVersion: 26.12.1
 toc: True
 ---
 

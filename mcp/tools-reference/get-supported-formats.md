@@ -7,7 +7,7 @@ description: "The get_supported_formats MCP tool lists the formats GroupDocs.Edi
 keywords: get_supported_formats MCP, which formats can AI edit, save docx as pdf epub, editor format families
 productName: GroupDocs.Editor MCP Server
 generated: true
-serverVersion: 26.10.0
+serverVersion: 26.12.1
 toc: True
 ---
 

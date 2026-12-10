@@ -1,6 +1,6 @@
 {
-  "serverVersion": "26.10.0",
-  "capturedFrom": "GroupDocs.Editor.Mcp@26.10.0",
+  "serverVersion": "26.12.1",
+  "capturedFrom": "GroupDocs.Editor.Mcp@26.12.1",
   "tools": [
     {
       "name": "get_document_info",

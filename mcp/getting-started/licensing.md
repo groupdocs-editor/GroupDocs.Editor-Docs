@@ -117,7 +117,7 @@ Ask your agent *"what is the license status of the editor server?"*. The [`get_l
   "licensed": true,
   "source": "metered-keys",
   "consumption": { "quantity": 1234.5678, "credit": 9642.0 },
-  "server": { "name": "GroupDocs.Editor.Mcp", "version": "26.10.0" },
+  "server": { "name": "GroupDocs.Editor.Mcp", "version": "26.12.1" },
   "engine": { "name": "GroupDocs.Editor", "version": "26.6.1" }
 }
 ```

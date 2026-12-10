@@ -7,7 +7,7 @@ description: "The get_document_info MCP tool inspects a document before editing:
 keywords: get_document_info MCP tool, inspect document before editing, how many worksheets slides AI, document format family MCP
 productName: GroupDocs.Editor MCP Server
 generated: true
-serverVersion: 26.10.0
+serverVersion: 26.12.1
 toc: True
 ---
 
